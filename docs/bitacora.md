@@ -7,3 +7,9 @@
 - Estado: terminado
 - Tiempo: 8.5 horas
 - Soldadura de todos los componentes en la placa
+
+## Fotos de la tarjeta del 2026-11-03 (componentes para el armado pre-final)
+- Microinterruptores con palanca y rodillo, modelo V-156-1C25 (3 unidades)
+
+![Componente en su bolsa](fotos/componentes-bolsa.jpeg)
+![Tres microinterruptores V-156-1C25](fotos/microswitches.jpeg)
