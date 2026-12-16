@@ -32,3 +32,10 @@
 - Actualicé la lista de materiales del proyecto: categoría, componente, modelo buscado, cantidad, estado de compra y links de cada ítem
 
 ![Planilla de lista de materiales actualizada](fotos/lista-materiales.png)
+
+## 2026-10-21 - Viendo de la parte mecánica de la estructura que hace falta imprimir
+- Estado: terminado
+- Tiempo: 2 horas
+- Simplifiqué lo que teníamos pensado para la parte mecánica del proyecto, revisando qué piezas de la estructura hace falta imprimir
+
+![Modelo 3D de la estructura simplificada](fotos/estructura-simplificada.png)
