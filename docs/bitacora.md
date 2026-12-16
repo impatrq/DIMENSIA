@@ -25,3 +25,10 @@
 - Estado: terminado
 - Tiempo: 1.5 horas
 - Estuve buscando esta pieza para poder presentar un prototipo el viernes, ya que la que pedimos llega la semana que viene
+
+## 2026-10-16 - Actualización de lista de materiales
+- Estado: terminado
+- Tiempo: 1 hora
+- Actualicé la lista de materiales del proyecto: categoría, componente, modelo buscado, cantidad, estado de compra y links de cada ítem
+
+![Planilla de lista de materiales actualizada](fotos/lista-materiales.png)
