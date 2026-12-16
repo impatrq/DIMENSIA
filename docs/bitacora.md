@@ -58,3 +58,10 @@
 - Estado: terminado
 - Tiempo: 0.5 horas
 - Me comuniqué con sponsors de electrónica para el proyecto
+
+## 2026-09-08 - Actualización de lista de materiales (tornillo y tuerca del husillo)
+- Estado: terminado
+- Tiempo: 1 hora
+- Averigüé si en aeronáutica había un tornillo del largo y diámetro que necesitamos, y no hay
+- Charlando con un profe del fondo concluimos que lo mejor es comprar el tornillo + tuerca de Mercado Libre, porque viene con todo lo necesario: el tornillo del largo, diámetro y paso de rosca que necesitamos, con una tuerca de bronce antifricción, más un resorte necesario
+- Fabricándolo me iba a gastar mucha plata y tiempo, y encontrar esa pieza es imposible acá, así que lo ideal es comprarla
