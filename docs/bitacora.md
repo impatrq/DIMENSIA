@@ -20,3 +20,8 @@
 - Agrandé el agujero del acople para poder adaptarlo al eje de nuestro motor, ya que venía acoplado a otro más chico
 
 ![Acople flexible de aluminio (imagen de referencia, no es foto propia)](fotos/acople-referencia.jpg)
+
+## 2026-10-27 - Búsqueda de acople de 6mm a 8mm
+- Estado: terminado
+- Tiempo: 1.5 horas
+- Estuve buscando esta pieza para poder presentar un prototipo el viernes, ya que la que pedimos llega la semana que viene
