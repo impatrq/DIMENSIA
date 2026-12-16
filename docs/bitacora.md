@@ -33,6 +33,15 @@
 
 ![Planilla de lista de materiales actualizada](fotos/lista-materiales.png)
 
+## 2026-09-30 - Análisis de alimentación de sistemas para ver qué compramos y diseñamos
+- Estado: terminado
+- Tiempo: 1 hora
+- Investigué alternativas para alimentar a Dimensia: baterías de 12 V, powerbanks, fuentes switching, etc. Analizando también los pull downs y pull ups necesarios para alimentar todo el circuito
+- Baterías analizadas: Melex GC2-8/170 (170 Ah) y Vision HP12-116W (12 V, 20 Ah)
+
+![Batería Melex GC2-8/170, 170 Ah](fotos/bateria-melex.jpeg)
+![Batería Vision HP12-116W, 12 V 20 Ah](fotos/bateria-vision.jpeg)
+
 ## 2026-09-22 - Corte de planchuelas para la base
 - Estado: terminado
 - Tiempo: 2 horas
