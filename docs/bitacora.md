@@ -53,3 +53,8 @@
 - Simplifiqué lo que teníamos pensado para la parte mecánica del proyecto, revisando qué piezas de la estructura hace falta imprimir
 
 ![Modelo 3D de la estructura simplificada](fotos/estructura-simplificada.png)
+
+## 2026-09-15 - Contacto con sponsors de electrónica
+- Estado: terminado
+- Tiempo: 0.5 horas
+- Me comuniqué con sponsors de electrónica para el proyecto
