@@ -33,6 +33,11 @@
 
 ![Planilla de lista de materiales actualizada](fotos/lista-materiales.png)
 
+## 2026-09-22 - Corte de planchuelas para la base
+- Estado: terminado
+- Tiempo: 2 horas
+- Medí los caños y los corté formando unas planchuelas. Esto va a ir soldado con los caños cortados la semana pasada
+
 ## 2026-10-21 - Viendo de la parte mecánica de la estructura que hace falta imprimir
 - Estado: terminado
 - Tiempo: 2 horas
