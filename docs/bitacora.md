@@ -72,3 +72,9 @@
 - Diseñé el elevador de piezas del proyecto
 
 ![Modelo 3D del elevador de piezas](fotos/elevador-piezas.png)
+
+## 2026-09-04 - Ver qué programa se usa y toda la data para imprimir en 3D
+- Estado: terminado
+- Tiempo: 1 hora
+- Estuve averiguando cómo diseñar piezas en 3D
+- Kory ya está diseñando las piezas en el programa
