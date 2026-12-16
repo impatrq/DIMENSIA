@@ -78,3 +78,8 @@
 - Tiempo: 1 hora
 - Estuve averiguando cómo diseñar piezas en 3D
 - Kory ya está diseñando las piezas en el programa
+
+## 2026-09-03 - Análisis de piezas a fabricar
+- Estado: terminado
+- Tiempo: 2 horas
+- En base a la investigación del otro día, estuve viendo lo que tenemos que fabricar, de qué material y cómo llevarlo a cabo, ya sea en impresora 3D o en el torno
