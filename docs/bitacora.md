@@ -13,3 +13,10 @@
 
 ![Componente en su bolsa](fotos/componentes-bolsa.jpeg)
 ![Tres microinterruptores V-156-1C25](fotos/microswitches.jpeg)
+
+## 2026-10-27 - Mecanizado de acople de motor a husillo
+- Estado: terminado
+- Tiempo: 1 hora
+- Agrandé el agujero del acople para poder adaptarlo al eje de nuestro motor, ya que venía acoplado a otro más chico
+
+![Acople flexible de aluminio (imagen de referencia, no es foto propia)](fotos/acople-referencia.jpg)
