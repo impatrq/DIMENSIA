@@ -65,3 +65,10 @@
 - Averigüé si en aeronáutica había un tornillo del largo y diámetro que necesitamos, y no hay
 - Charlando con un profe del fondo concluimos que lo mejor es comprar el tornillo + tuerca de Mercado Libre, porque viene con todo lo necesario: el tornillo del largo, diámetro y paso de rosca que necesitamos, con una tuerca de bronce antifricción, más un resorte necesario
 - Fabricándolo me iba a gastar mucha plata y tiempo, y encontrar esa pieza es imposible acá, así que lo ideal es comprarla
+
+## 2026-08-19 - Diseño de elevador de piezas
+- Estado: terminado
+- Tiempo: 1.5 horas
+- Diseñé el elevador de piezas del proyecto
+
+![Modelo 3D del elevador de piezas](fotos/elevador-piezas.png)
