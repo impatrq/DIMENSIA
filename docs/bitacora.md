@@ -88,3 +88,8 @@
 - Estado: terminado
 - Tiempo: 1 hora
 - Me comuniqué con sponsors para el proyecto
+
+## 2026-09-02 - Analizando piezas que hay que fabricar (torno, impresora 3D)
+- Estado: terminado
+- Tiempo: 3 horas
+- Dividiendo cada parte de la estructura, me puse a averiguar qué piezas vamos a tener que fabricar. Por ejemplo, un carro que adapta el plato con el husillo y permite que suba o baje
