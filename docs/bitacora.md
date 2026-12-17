@@ -99,3 +99,12 @@
 - Tiempo: 0.5 horas
 - Debatimos cómo avanzar conectando la estructura con la electrónica
 - Fuimos ideando un plan semana a semana para avanzar con el proyecto
+
+## 2026-08-12 - Estructura/diseño final
+- Estado: terminado
+- Tiempo: 4 horas
+- Trabajo en equipo
+- Después de hacer muchos planos, ideas y puntos de vista diferentes, quedó cerrada la estructura a construir
+- Objetivo de la semana: terminar los planos y conseguir los materiales necesarios para la construcción
+
+![Modelo 3D de la estructura final del proyecto](fotos/estructura-final.png)
