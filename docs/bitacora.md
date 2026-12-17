@@ -93,3 +93,9 @@
 - Estado: terminado
 - Tiempo: 3 horas
 - Dividiendo cada parte de la estructura, me puse a averiguar qué piezas vamos a tener que fabricar. Por ejemplo, un carro que adapta el plato con el husillo y permite que suba o baje
+
+## 2026-09-01 - Charla técnica con todo el equipo
+- Estado: terminado
+- Tiempo: 0.5 horas
+- Debatimos cómo avanzar conectando la estructura con la electrónica
+- Fuimos ideando un plan semana a semana para avanzar con el proyecto
