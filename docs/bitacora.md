@@ -108,3 +108,38 @@
 - Objetivo de la semana: terminar los planos y conseguir los materiales necesarios para la construcción
 
 ![Modelo 3D de la estructura final del proyecto](fotos/estructura-final.png)
+
+## 2026-10-29 - Montar el motor al husillo T8 y probar el elevador de carga
+- Estado: terminado
+- Tiempo: 4 horas
+- Trabajo en equipo
+
+### Montaje y sentido
+- Acoplé el motor al husillo con el acople que mecanizamos y verifiqué el sentido de giro a mano y con el motor
+- Con `SENTIDO_SUBIR = 1` el acople gira en sentido horario y la tuerca sube; en sentido antihorario baja
+- En 10 s a 800 Hz el acople da unas 2,3 vueltas y la tuerca sube unos 18 mm, lo que coincide con los 8 mm por vuelta medidos
+- Todavía no tenemos la guía antigiro, así que durante las pruebas sostuve la tuerca con un dedo apoyado en el costado de la brida
+
+### Driver y fuente
+- Al principio el motor hacía ruido pero no giraba. Medí la tensión en el driver y caía de 11 a 9 V cuando mandaba el giro, mientras que la fuente se mantenía en 12 V
+- El problema eran los cables del empalme que compartían la fuente con el servo y el stepdown. Al conectar el driver directo a la fuente se mantuvo en 12 V y el motor giró
+- Al ver que las vueltas daban la mitad de lo esperado, revisé los DIP del driver: estaban en 1/32 de micropaso (6400 pulsos por vuelta) y en 3,5 A. Los dejé en 1/16 (3200 pulsos) y 2,0 A, como estaba planeado
+
+### Velocidad
+- Con 1/16, la velocidad es f/400 mm/s
+- Probé ida y vuelta de 10 s a 1500 Hz (~3,75 mm/s): subió unos 35 mm y volvió a la marca inicial, sin perder pasos y con el sonido parejo
+- Dejé `F_MAX` = 1500 Hz y un timeout de 45 s para 80 mm de recorrido, a ajustar cuando se defina el recorrido útil real
+
+### Finales de carrera
+- Los finales todavía no están montados, así que los accioné a mano
+- Primero los confundí: apretaba el de ABAJO (D33) creyendo que era el de ARRIBA (D32). Los leí con el motor parado y vi que cada uno cambia en el pin correcto
+- Con eso, `subir` frenó y devolvió `True` al apretar ARRIBA, y `bajar` hizo lo mismo con ABAJO. Los marqué para no volver a confundirlos
+
+### Pendiente
+- Armar el carro de madera con dos varillas lisas, una a cada lado del husillo, con 4 rodamientos lineales, para que la tuerca no gire y el carro no se incline
+- Montar los finales con una leva sobre el carro y los topes mecánicos en los extremos
+- Probar con el plato y la pieza (el plato todavía no está bien fijado al servo, y hay que recalibrar `TIEMPO_PASO_45_MS` con la pieza puesta)
+- Correr el ciclo completo con el carro real
+- Como el husillo no se autobloquea, con la fuente apagada el carro cargado puede bajar solo, así que conviene bajarlo antes de cortar la fuente
+
+![Prueba del motor con el husillo T8, el driver y los finales de carrera](fotos/montaje-husillo.jpeg)
